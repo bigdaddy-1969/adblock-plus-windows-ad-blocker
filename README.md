@@ -1,0 +1,1 @@
+# adblock-plus-windows-ad-blocker
